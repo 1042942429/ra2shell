@@ -14,7 +14,7 @@ import android.widget.FrameLayout;
 
 public class MainActivity extends Activity {
 
-    private static final String GAME_URL = "https://game.ra2web.com/";
+    private static final String GAME_URL = "https://web.youlidefuchou.com/";
     private WebView webView;
 
     @SuppressLint("SetJavaScriptEnabled")
